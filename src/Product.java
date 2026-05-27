@@ -34,7 +34,7 @@ public abstract class Product{
     }
     @Override
     public String toString(){
-        return "Barcode: " + barcode + "\nProduct Name: " + productName + "\nPrice: $" + String.format("%.2f", price);
+        return "\nBarcode: " + barcode + "\nProduct Name: " + productName + "\nPrice: $" + String.format("%.2f", price);
     }
     public void applyDiscount(double discountPercentage){
         price = price - (price * (discountPercentage/ 100.00));
