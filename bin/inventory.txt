@@ -1,0 +1,13 @@
+0001 Apple 0.3 10 Organic
+0002 Orange 0.2 20 Regular
+0003 Carrot 0.25 30 Organic
+0004 Cucumber 0.1 40 Regular
+1001 Pie 3.0 10 Gluten
+1002 Strudel 3.5 30 NoGluten
+1003 Muffin 2.5 40 NoGluten
+1004 Croissant 3.25 20 Gluten
+2001 Milk 5.0 10 03022026
+2002 Yogurt 1.5 40 03022026
+2003 Mayonaise 4.0 50 03022026
+3001 Peas 0.5 40 03022026
+3002 Beans 0.6 50 03022026
